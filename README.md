@@ -1,5 +1,17 @@
 # S-Gold Media Player
 
+<p align="center">
+  <img src="screenshots/1.jpeg" width="230" alt="Главный экран">
+  <img src="screenshots/2.jpeg" width="230" alt="Настройки">
+</p>
+<p align="center">
+  <img src="screenshots/3.jpeg" width="230" alt="Поиск файлов">
+  <img src="screenshots/4.jpeg" width="230" alt="О приложении">
+</p>
+<p align="center">
+  <img src="screenshots/5.jpeg" width="230" alt="Использованные проекты">
+</p>
+
 S-Gold Media Player с интегрированными оригинальными библиотеками Yamaha MA-5 и Yamaha MA-7 из программ ATS-MA2 и MCP-MA7. Библиотеки запускаются в изолированном воркере в окружении Wine. Для исполнения x86-кода на ARM64 используется Box64. Окружение собрано на основе компонентов Winlator.
 
 Режимы воспроизведения:
