@@ -34,5 +34,3 @@ S-Gold Media Player с интегрированными оригинальным
 - [Yamaha SMAF Player](https://github.com/akustikrausch/yamaha-smaf-player)
 - [Tone.js MIDI](https://github.com/Tonejs/Midi)
 - [MIDI.py](https://peterbillam.gitlab.io/pjb_lua/index.html#python)
-- [LAME](https://lame.sourceforge.io/)
-- [ALSA](https://www.alsa-project.org/wiki/Introduction)
