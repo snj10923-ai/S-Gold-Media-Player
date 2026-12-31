@@ -28,8 +28,6 @@ S-Gold Media Player с интегрированными оригинальным
 
 - [QEMU-PMB887X](https://github.com/siemens-mobile-hacks/qemu-pmb887x)
 - [Teakra](https://github.com/wwylele/teakra)
-- [Yamaha ATS-MA2](https://manualzilla.com/doc/5739348/ma-2-authoring-tool-user-s-manual--ats-ma2)
-- [Yamaha MCP-MA7](https://manualzz.com/doc/6650918/mcp-ma7-user-s-manual)
 - [Winlator](https://github.com/brunodev85/winlator)
 - [Wine](https://www.winehq.org/)
 - [Box64](https://github.com/ptitSeb/box64)
