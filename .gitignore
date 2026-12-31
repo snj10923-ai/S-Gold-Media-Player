@@ -1,0 +1,17 @@
+/build/
+/out/
+*.apk
+*.keystore
+*.jks
+*.p12
+*.log
+*.so
+*.dll
+*.exe
+*.sf2
+*.sf3
+*.mid
+*.midi
+*.mmf
+/local.properties
+/.idea/
