@@ -25,4 +25,4 @@ No render-based seek mechanism was added by this integration.
 
 ## Distribution
 
-This is a source-review snapshot, not an independently licensed public release. The project's own license and the provenance and distribution terms of any separately supplied runtime or assets must be established before publication. Third-party notices must be retained. No signing material, test corpus, logs, OEM images or precompiled runtime is included.
+The original S-Gold Media Player source code in this repository is licensed under GNU GPL version 2 (GPL-2.0-only); see LICENSE. Third-party components retain their own licenses. This does not grant rights to the separately supplied runtime or assets; their distribution terms must be established separately. Third-party notices must be retained. No signing material, test corpus, logs, OEM images or precompiled runtime is included.
