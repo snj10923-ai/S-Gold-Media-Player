@@ -24,7 +24,7 @@ S-Gold Media Player с интегрированными оригинальным
 
 Возможны проблемы с совместимостью и ошибки.
 
-## Использованные проекты
+## Credits
 
 - [QEMU-PMB887X](https://github.com/siemens-mobile-hacks/qemu-pmb887x)
 - [Teakra](https://github.com/wwylele/teakra)
